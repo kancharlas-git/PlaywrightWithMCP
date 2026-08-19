@@ -1,0 +1,15 @@
+{
+	"servers": {
+		"my-mcp-server-21e2fda5": {
+			"type": "stdio",
+			"sandboxEnabled": false,
+			"command": "npx",
+			"cwd": "${workspaceFolder}",
+			"args": [
+				"@playwright/mcp@0.0.79"
+			],
+			"env": {}
+		}
+	},
+	"inputs": []
+}
